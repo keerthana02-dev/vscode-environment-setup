@@ -23,7 +23,6 @@ This project demonstrates how to set up Visual Studio Code for Java development 
 ## Project
 Create intro program.
 
-The program accepts student name and age as input and displays the student details.
 
 ## Screenshots
 <img width="2709" height="1583" alt="scr1" src="https://github.com/user-attachments/assets/f07dae73-095d-414a-983c-4c3382bc4a4b" />
